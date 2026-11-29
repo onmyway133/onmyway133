@@ -44,13 +44,13 @@
       <a href="https://conf.fyi"><img src="assets/sites/conf-fyi.png" width="48" align="left" alt="Conference FYI icon"></a>
       <b><a href="https://conf.fyi">Conference FYI</a></b><br>
       Find your next tech conference by country and topic, with speakers and talks.<br>
-      <a href="https://conf.fyi">conf.fyi</a> · <a href="https://github.com/onmyway133/conf-data">data</a>
+      <a href="https://conf.fyi">conf.fyi</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://layoffmap.com"><img src="assets/sites/layoffmap.png" width="48" align="left" alt="Layoff Map icon"></a>
       <b><a href="https://layoffmap.com">Layoff Map</a></b><br>
       A live map of tech layoffs, each event linked to its source.<br>
-      <a href="https://layoffmap.com">layoffmap.com</a> · <a href="https://github.com/onmyway133/layoff-data">data</a>
+      <a href="https://layoffmap.com">layoffmap.com</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://wwdctogether.com"><img src="assets/sites/wwdctogether.png" width="48" align="left" alt="WWDC Together icon"></a>
