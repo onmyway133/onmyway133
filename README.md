@@ -8,7 +8,7 @@
   <a href="https://www.github.com/onmyway133"><img src="https://img.shields.io/github/followers/onmyway133?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
 </p>
 
-### 🧰 Open source Mac apps
+### ⭐ Popular repos
 
 <table>
   <tr>
@@ -28,8 +28,6 @@
     </td>
   </tr>
 </table>
-
-### ⭐ Popular repos
 
 - [**awesome-ios-animation**](https://github.com/onmyway133/awesome-ios-animation) ![](https://img.shields.io/github/stars/onmyway133/awesome-ios-animation?style=social) A collection of iOS animation repos
 - [**awesome-ios-architecture**](https://github.com/onmyway133/awesome-ios-architecture) ![](https://img.shields.io/github/stars/onmyway133/awesome-ios-architecture?style=social) Better ways to structure iOS apps
