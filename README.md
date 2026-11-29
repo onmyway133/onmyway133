@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://onmyway133.com"><img src="https://img.shields.io/badge/blog-onmyway133.com-0891b2?style=for-the-badge&labelColor=1c1917" /></a>
-  <a href="https://www.twitter.com/onmyway133"><img src="https://img.shields.io/twitter/follow/onmyway133?logo=x&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+  <a href="https://x.com/onmyway133"><img src="https://img.shields.io/badge/X-@onmyway133-0891b2?style=for-the-badge&logo=x&logoColor=white&labelColor=1c1917" alt="X" /></a>
   <a href="https://www.github.com/onmyway133"><img src="https://img.shields.io/github/followers/onmyway133?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
 </p>
 
