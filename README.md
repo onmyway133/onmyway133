@@ -8,6 +8,20 @@
   <a href="https://www.github.com/onmyway133"><img src="https://img.shields.io/github/followers/onmyway133?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
 </p>
 
+<div align="center">
+
+# onmyway133
+
+<img src="https://gitpassport.com/card/rank.svg?user=onmyway133&theme=midnight" alt="GitHub stats" />
+<img src="https://gitpassport.com/card/languages.svg?user=onmyway133&theme=midnight" alt="Top languages" />
+
+<img src="https://gitpassport.com/card/streak.svg?user=onmyway133&theme=midnight" alt="Streak" />
+
+<img src="https://gitpassport.com/card/repos.svg?user=onmyway133&theme=midnight" alt="Top repositories" />
+
+</div>
+
+
 ### ⭐ Popular repos
 
 <table>
